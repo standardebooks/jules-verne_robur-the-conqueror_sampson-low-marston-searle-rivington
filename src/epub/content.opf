@@ -73,8 +73,8 @@
 		<dc:contributor id="artist">Maurice Jean Bourguignon</dc:contributor>
 		<meta property="file-as" refines="#artist">Bourguignon, Maurice Jean</meta>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Norman Wolcott</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Wolcott, Norman</meta>
+		<dc:contributor id="transcriber-1">Norman M. Wolcott</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Wolcott, Norman M.</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">Ara Hacopian</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Hacopian, Ara</meta>
